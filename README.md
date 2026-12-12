@@ -72,4 +72,4 @@ plugin** later. Keep that contract stable.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+PolyForm Strict 1.0.0 — see [LICENSE](LICENSE).
